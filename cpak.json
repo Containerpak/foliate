@@ -4,7 +4,7 @@
   "name": "Foliate",
   "description": "Read EPUB, MOBI, AZW and comic book files.",
   "version": "3.3.0",
-  "image": "ghcr.io/containerpak/foliate@sha256:1a7aa89e2e544fd47432b82b6d4fd97344df2b5d02eb65bceef5f6737e8d33cc",
+  "image": "ghcr.io/containerpak/foliate@sha256:47f1f5a5c13bec05d15ef156577581b21040f13fd0b39efafcd3afac6a08711e",
   "binaries": [
     "/usr/bin/foliate"
   ],
